@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/backend/">
+    <Project Path="backend/TgMediaSaver.API/TgMediaSaver.API.csproj" />
+    <Project Path="backend/TgMediaSaver.Common/TgMediaSaver.Common.csproj" />
+    <Project Path="backend/TgMediaSaver.Contracts/TgMediaSaver.Contracts.csproj" />
+    <Project Path="backend/TgMediaSaver.Core/TgMediaSaver.Core.csproj" />
+  </Folder>
+</Solution>

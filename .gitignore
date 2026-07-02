@@ -1,0 +1,33 @@
+# Docker
+mongo_data/
+
+# Downloaded media (user content, can be large)
+music/
+
+# .NET build output
+*/bin/
+*/obj/
+*.user
+*.suo
+.vs/
+
+# Frontend
+*/node_modules/
+*/dist/
+frontend/.vite/
+
+# Secrets & environment
+.env
+*.env
+
+# macOS
+.DS_Store
+**/.DS_Store
+
+# WTelegram session data (may contain auth tokens)
+*.session
+*.session.lock
+
+# Logs
+*.log
+logs/

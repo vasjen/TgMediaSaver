@@ -1,0 +1,17 @@
+/Users/vasjen/TgMusicBot/backend/TgMusicBot.Core/obj/Debug/net10.0/TgMusicBot.Core.csproj.AssemblyReference.cache
+/Users/vasjen/TgMusicBot/backend/TgMusicBot.Core/obj/Debug/net10.0/TgMusicBot.Core.GeneratedMSBuildEditorConfig.editorconfig
+/Users/vasjen/TgMusicBot/backend/TgMusicBot.Core/obj/Debug/net10.0/TgMusicBot.Core.AssemblyInfoInputs.cache
+/Users/vasjen/TgMusicBot/backend/TgMusicBot.Core/obj/Debug/net10.0/TgMusicBot.Core.AssemblyInfo.cs
+/Users/vasjen/TgMusicBot/backend/TgMusicBot.Core/obj/Debug/net10.0/TgMusicBot.Core.csproj.CoreCompileInputs.cache
+/Users/vasjen/TgMusicBot/backend/TgMusicBot.Core/bin/Debug/net10.0/TgMusicBot.Core.deps.json
+/Users/vasjen/TgMusicBot/backend/TgMusicBot.Core/bin/Debug/net10.0/TgMusicBot.Core.dll
+/Users/vasjen/TgMusicBot/backend/TgMusicBot.Core/bin/Debug/net10.0/TgMusicBot.Core.pdb
+/Users/vasjen/TgMusicBot/backend/TgMusicBot.Core/bin/Debug/net10.0/TgMusicBot.Common.dll
+/Users/vasjen/TgMusicBot/backend/TgMusicBot.Core/bin/Debug/net10.0/TgMusicBot.Contracts.dll
+/Users/vasjen/TgMusicBot/backend/TgMusicBot.Core/bin/Debug/net10.0/TgMusicBot.Contracts.pdb
+/Users/vasjen/TgMusicBot/backend/TgMusicBot.Core/bin/Debug/net10.0/TgMusicBot.Common.pdb
+/Users/vasjen/TgMusicBot/backend/TgMusicBot.Core/obj/Debug/net10.0/TgMusicB.9698F946.Up2Date
+/Users/vasjen/TgMusicBot/backend/TgMusicBot.Core/obj/Debug/net10.0/TgMusicBot.Core.dll
+/Users/vasjen/TgMusicBot/backend/TgMusicBot.Core/obj/Debug/net10.0/refint/TgMusicBot.Core.dll
+/Users/vasjen/TgMusicBot/backend/TgMusicBot.Core/obj/Debug/net10.0/TgMusicBot.Core.pdb
+/Users/vasjen/TgMusicBot/backend/TgMusicBot.Core/obj/Debug/net10.0/ref/TgMusicBot.Core.dll
